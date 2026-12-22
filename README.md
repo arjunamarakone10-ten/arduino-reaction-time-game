@@ -16,7 +16,7 @@ A reaction-time game built from scratch on an Arduino UNO.
 - Potentiometer
 
 ## What I learned
-Coordinating the LCD and button I/O without one interfering with the timing of the other was the hardest part to get right, along with implementing reliable button debouncing.
+Coordinating the LCD and button I/O without one interfering with the timing of the other was the hardest part to get right.
 
 ## Status
 Complete
